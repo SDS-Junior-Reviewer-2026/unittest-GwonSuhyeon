@@ -70,4 +70,11 @@ class CalculatorTest {
         // 검증
         assertThat(result).isEqualTo(expected);
     }
+
+    @Test
+    void divide() {
+        int expected = 5;
+        int result = calculator.divide(10, 2);
+        assertThat(result).isEqualTo(expected);
+    }
 }

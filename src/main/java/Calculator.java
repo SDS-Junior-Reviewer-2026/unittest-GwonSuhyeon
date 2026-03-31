@@ -25,4 +25,28 @@ public class Calculator {
         }
         return result;
     }
+
+    public int divide(int a, int b) {
+        int result = 0;
+
+        // 결과가 양수일지 음수일지
+        int flag = 0;
+        if (a < 0) {
+            flag++;
+            a = -a;
+        }
+        if (b < 0){
+            flag++;
+            b = -b;
+        }
+
+        // 나누기
+        while (a > 0) {
+            a = adder.add(a, -b);
+            result++;
+        }
+
+        if (flag % 2 == 1) result = -result; // 마지막에
+        return result;
+    }
 }
